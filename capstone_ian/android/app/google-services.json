@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248309478322",
+    "project_id": "student-reminder-257b2",
+    "storage_bucket": "student-reminder-257b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248309478322:android:38e847ca2b70e2f9552aab",
+        "android_client_info": {
+          "package_name": "com.example.capstone_ian"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJIhudsuJ7G3O1VpccYRPX_-mgmgbe1us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
